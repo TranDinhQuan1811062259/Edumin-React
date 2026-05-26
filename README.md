@@ -1,6 +1,6 @@
 # Edumin React
 
-Link vercel: https://edumin-he-thong-quan-ly-giao-duc-re.vercel.app/
+Link vercel: https://edumin-react.vercel.app/
 
 ## Cách chạy
 
